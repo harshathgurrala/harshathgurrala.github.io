@@ -1,30 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Harshath | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harshath — Portfolio</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1012);--ink:light-dark(#141518,#e8e8ea);--mute:light-dark(#6b6e76,#8e9199);--rule:light-dark(#e6e6e9,#24262b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Times New Roman",Times,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:660px;margin:0 auto;padding:clamp(48px,10vw,120px) max(6vw,20px) 64px}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px;transition:text-decoration-color .15s}
+a:hover,a:focus-visible{text-decoration-color:currentColor;outline:none}
+h1{font:400 clamp(38px,7vw,48px)/1.05 "Times New Roman",Times,serif;letter-spacing:-.01em;margin:0 0 16px}
+h2{font:italic 400 16px/1.75 "Times New Roman",Times,serif;color:var(--mute);margin:0}
+.lede{font-size:20px;line-height:1.5;color:var(--mute);max-width:34em;margin:0;text-wrap:pretty}
+.lede strong,strong{color:var(--ink);font-weight:400}
+section{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 32px;padding:28px 0}
+header{padding-bottom:40px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.t{font-weight:400}
+.m{color:var(--mute);font-size:16px;line-height:1.5;margin-top:2px}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.yr{color:var(--mute);font-size:16px;font-style:italic;white-space:nowrap;font-variant-numeric:tabular-nums}
+.links{display:flex;flex-wrap:wrap;gap:8px 24px}
+footer{color:var(--mute);font-size:13px;padding-top:56px}
+@media(max-width:600px){section{grid-template-columns:1fr;gap:12px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-  <header>
-    <h1>Harshath</h1>
-    <p class="tagline">Welcome to my portfolio — coming soon.</p>
-  </header>
-  <main>
-    <section id="about">
-      <h2>About</h2>
-      <p>A little about me will go here.</p>
-    </section>
-    <section id="projects">
-      <h2>Projects</h2>
-      <p>Projects will go here.</p>
-    </section>
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Contact links will go here.</p>
-    </section>
-  </main>
-  <footer>&copy; 2026 Harshath</footer>
+<main>
+
+<header>
+  <h1>Harshath</h1>
+  <p class="lede">Building toward <strong>AI product management</strong> — from mechanical engineering, through an MBA, into the messy middle where models meet real users.</p>
+</header>
+
+<section>
+  <h2>Now</h2>
+  <p style="margin:0">MBA (Finance &amp; Technology) at FMS, University of Delhi. Joining <strong>Tata Play</strong> full-time after graduation.</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <ul>
+    <li>
+      <div class="row"><span class="t">Tata Play — Customer Operations</span><span class="yr">Summer intern</span></div>
+      <div class="m">Speech analytics and conversational AI; NPS / NEF diagnostic analysis across customer touchpoints.</div>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <ul>
+    <li>
+      <div class="t">Enterprise LLM selection framework</div>
+      <div class="m">Dissertation — a decision framework for how enterprises should choose between language models.</div>
+    </li>
+    <li>
+      <div class="t">Swipe-based outfit recommender</div>
+      <div class="m">LLM-powered, swipe-to-rate recommendation app that doubles as an RL environment.</div>
+    </li>
+    <li>
+      <div class="t">Fine-tuning a small open model</div>
+      <div class="m">Hands-on exploration of fine-tuning workflows on a compact LLM.</div>
+    </li>
+    <li>
+      <div class="t">Poker odds calculator</div>
+      <div class="m">A personal tool for computing hand equities.</div>
+    </li>
+    <li>
+      <div class="t">HCL Technologies DCF</div>
+      <div class="m">Discounted cash flow valuation model.</div>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <ul>
+    <li>
+      <div class="row"><span class="t">Faculty of Management Studies, University of Delhi</span><span class="yr">MBA (FT)</span></div>
+    </li>
+    <li>
+      <div class="row"><span class="t">IIT Indore</span><span class="yr">B.Tech, Mechanical</span></div>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="links">
+    <a href="mailto:you@example.com">you@example.com</a>
+    <a href="https://www.linkedin.com/">LinkedIn</a>
+    <a href="https://github.com/harshathgurrala">GitHub</a>
+  </div>
+</section>
+
+<footer>&copy; 2026 Harshath</footer>
+
+</main>
 </body>
 </html>
